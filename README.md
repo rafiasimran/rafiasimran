@@ -65,7 +65,8 @@ Reads a week of robot cell logs, finds every stoppage, traces chains of alarms b
 **[Data QA for Machine Learning](https://github.com/rafiasimran/ml-data-qa)**
 A test suite for training data: 21 checks for leakage, train/test overlap, label noise and drift, each with a severity and a fix, behind a gate that stops a broken dataset reaching training. On its sample data the broken version scores 0.93 AUC and the cleaned one 0.59, which is the real number. Python, pandas, numpy, pytest, GitHub Actions. [Findings](https://github.com/rafiasimran/ml-data-qa/blob/main/docs/FINDINGS.md)
 
-**Also built:** an AWS + Terraform ETL pipeline.
+**[Industrial Energy ETL on AWS](https://github.com/rafiasimran/industrial-energy-etl)**
+A serverless pipeline that cleans messy factory energy readings (three timestamp formats, mixed Wh and kWh, duplicates, sensor faults) and makes them queryable in Athena. Every bucket, role, function and table is defined in Terraform, and each run writes a quality report: 7,416 rows in, 6,840 clean. I deployed it in my own AWS account. AWS (S3, Lambda, Glue, Athena), Terraform, Python, SQL, pytest, GitHub Actions.
 
 ## Writing
 
