@@ -57,7 +57,7 @@ Industrial energy optimization with quantum-classical hybrid methods on Rigetti 
 *Our dashboard: graph partitioning with preconditioned QAOA, gate and depth metrics, and a comparison against classical methods and Rigetti Ankaa-3 hardware results.*
 
 **[Munich Air Quality Monitor](https://github.com/rafiasimran/munich-air-quality-monitor)**
-A daily data pipeline that collects Munich air-quality and weather data, runs five data-quality checks (missing values, out-of-range readings, sudden jumps, stuck sensors, missing hours), stores it in SQLite and publishes a live dashboard. Python, SQL, pytest, GitHub Actions. [Live dashboard](https://rafiasimran.github.io/munich-air-quality-monitor/)
+A daily pipeline that compares model air-quality data with two real measuring stations in Munich, checks both for sensor problems and labels every hour with the conditions an outdoor robot or drone would face (rain, fog, haze). On a busy road the model reads NO₂ about 10 µg/m³ too low; the checks also caught a station reporting more PM2.5 than PM10. Monthly versioned dataset releases. Python, SQL, pytest, GitHub Actions. [Live dashboard](https://rafiasimran.github.io/munich-air-quality-monitor/)
 
 **[RoboTriage: fault triage for robot cells](https://github.com/rafiasimran/robotriage)**
 Reads a week of robot cell logs, finds every stoppage, traces chains of alarms back to the one fault that caused them, ranks problems by downtime lost and flags faults that are getting worse. Runs every morning with GitHub Actions. Python, pytest. [Latest report](https://github.com/rafiasimran/robotriage/blob/main/reports/report.md)
