@@ -75,6 +75,6 @@ I write about AI, data and testing on [DEV](https://dev.to/rafiacloud).
 
 I'm open to working with teams building new products with AI, in Munich or remote.
 
-[Live CV](https://rafiaimran.cloud) · [Blog on DEV](https://dev.to/rafiacloud) · imranrafia25789@gmail.com
+ [Blog on DEV](https://dev.to/rafiacloud) · rafifiedcloud@gmail.com
 
-🇬🇧 English (C1) · 🇩🇪 German (B1, in progress)
+🇬🇧 English (C1) · 🇩🇪 German (B1)
