@@ -48,7 +48,7 @@ A dashboard MVP that finds idle energy waste in microscope workflow data, with a
 **[TaxoSort: AI learning content classifier](https://github.com/rafiasimran/taxosort1)**
 Sorts course titles into structured taxonomies (L&D, Bloom's, skills frameworks) with Claude, Gemini or OpenAI, and exports LMS-ready CSV. Single-file web app, no backend. [Live demo](https://rafiasimran.github.io/taxosort1/taxosort1.html)
 
-**[Q-Volution Hackathon: Rigetti Challenge, Top 5](https://q-volution-hackathon.vercel.app/)**
+**[Q-Volution Hackathon: Rigetti Challenge, Top 5](https://q-volution-hackathon.vercel.app/dashboard)**
 Industrial energy optimization with quantum-classical hybrid methods on Rigetti quantum hardware.
 
 <img src="assets/QVolution%20Rigetti%20Dashboard%20hackathon.png" alt="Q-Volution dashboard: QAOA Max-Cut on a power-grid graph, compared with GW-SDP, simulated annealing and Rigetti Ankaa-3 hardware" width="100%">
