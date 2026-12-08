@@ -17,14 +17,20 @@ interests   research, product strategy and emerging technologies
 
 ### `/selected.systems`
 
-| System | Engineering focus |
-| :--- | :--- |
-| **[TaxoSort](https://github.com/rafiasimran/taxosort1)** · [Demo](https://taxosort-v3.vercel.app) | Local-first taxonomy classification, human review and structured exports |
-| **[EcoScope](https://github.com/rafiasimran/ecoscope-zeiss-case-study)** · [Demo](https://ecoscope-five.vercel.app/) | Industrial energy optimization · ZEISS Energy Smart AI Challenge, first prize |
-| **[ML Data QA](https://github.com/rafiasimran/ml-data-qa)** | Data validation, leakage detection and reproducible evaluation |
-| **[Automation Pipeline](https://github.com/rafiasimran/blog-automation-pipeline-showcase)** | LLM workflows, quality gates and human editorial approval |
-| **[Industrial Energy ETL](https://github.com/rafiasimran/industrial-energy-etl)** | Serverless AWS data pipeline with Terraform and quality reporting |
-| **[RoboTriage](https://github.com/rafiasimran/robotriage)** | Fault correlation and downtime analysis on simulated robot logs |
+<div align="center">
+
+<a href="https://github.com/rafiasimran/taxosort1"><img src="assets/cards/taxosort.svg" alt="TaxoSort — open repository" width="48%" /></a>
+<a href="https://github.com/rafiasimran/ecoscope-zeiss-case-study"><img src="assets/cards/ecoscope.svg" alt="EcoScope — open repository" width="48%" /></a>
+
+<a href="https://github.com/rafiasimran/ml-data-qa"><img src="assets/cards/ml-data-qa.svg" alt="ML Data QA — open repository" width="48%" /></a>
+<a href="https://github.com/rafiasimran/blog-automation-pipeline-showcase"><img src="assets/cards/automation.svg" alt="Automation Pipeline — open repository" width="48%" /></a>
+
+<a href="https://github.com/rafiasimran/industrial-energy-etl"><img src="assets/cards/industrial-etl.svg" alt="Industrial Energy ETL — open repository" width="48%" /></a>
+<a href="https://github.com/rafiasimran/robotriage"><img src="assets/cards/robotriage.svg" alt="RoboTriage — open repository" width="48%" /></a>
+
+</div>
+
+**Live demos:** [TaxoSort](https://taxosort-v3.vercel.app) · [EcoScope](https://ecoscope-five.vercel.app/)
 
 ### `/engineering.signals`
 
