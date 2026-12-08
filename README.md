@@ -1,33 +1,66 @@
+<div align="center">
+
 # Rafia Imran
 
-Engineering Physics & Data Science student at Munich University of Applied Sciences. I work on applied AI, software quality, automation and engineering data projects. My background includes a software QA internship and volunteer network support at a student residence in Munich.
+**Software · Applied AI · Product Engineering**
 
-## Selected projects
+Building tools that turn complex workflows into usable, reliable systems.
 
-| Project | What it demonstrates |
-| --- | --- |
-| [EcoScope — ZEISS AI Challenge, first prize (team)](https://github.com/rafiasimran/ecoscope-zeiss-case-study) | Product research, requirements, Figma prototyping, team coordination and live demonstration of an industrial energy optimization MVP. The case study credits the application developer. |
-| [TaxoSort](https://github.com/rafiasimran/taxosort1) | Learning-content classification, human review and structured exports. [v3 demo](https://taxosort-v3.vercel.app) · [v3 source branch](https://github.com/rafiasimran/taxosort1/tree/enhancement/taxosort-v3). |
-| [Data QA for Machine Learning](https://github.com/rafiasimran/ml-data-qa) | Data validation, leakage detection and reproducible experiments on synthetic datasets. |
-| [Blog Automation Pipeline](https://github.com/rafiasimran/blog-automation-pipeline-showcase) | Scheduled Python and Gemini workflows with quality checks and human editorial approval. Public case study; implementation is private. |
+[Technical writing](https://dev.to/rafiacloud) · [Contact](mailto:rafiaimran.de@gmail.com)
 
-## Additional engineering work
+</div>
 
-- [RoboTriage](https://github.com/rafiasimran/robotriage) — fault triage and downtime analysis using simulated robot-cell logs.
-- [Munich Air Quality Monitor](https://github.com/rafiasimran/munich-air-quality-monitor) — environmental data collection, validation and model-to-station comparison.
-- [Industrial Energy ETL](https://github.com/rafiasimran/industrial-energy-etl) — AWS/Terraform pipeline demonstrated with synthetic energy readings.
-- [Q-Volution Rigetti Challenge](https://q-volution-hackathon.vercel.app/dashboard) — team project on quantum-classical energy optimization; top-five recognition.
+---
 
-## Tools and interests
+## What I explore
 
-Python, SQL, JavaScript, MATLAB, Simulink, Git, software testing (manual and Playwright), AI-assisted prototyping and workflow automation. My repositories document the specific tools, methods and limitations of each project.
+I work at the intersection of software, engineering and product discovery. I am interested in the whole lifecycle of a system: understanding the problem, choosing an architecture, building a prototype, testing its assumptions and deciding what is worth improving.
 
-I write and edit technical articles on [DEV](https://dev.to/rafiacloud) and enjoy reading scientific research.
+- **Applied AI & automation** — structured workflows, classification, human review and reliable outputs.
+- **Software & data quality** — testing, validation, reproducible experiments and failure analysis.
+- **Product engineering** — translating domain problems into useful interfaces and practical systems.
+- **Scientific computing** — industrial data, simulation and emerging computational methods.
 
-## Contact
+## Selected work
 
-Open to working-student opportunities in applied AI, automation, R&D and technical product development in Munich.
+| Project | Engineering focus |
+| :--- | :--- |
+| **[TaxoSort](https://github.com/rafiasimran/taxosort1)** · [Live app](https://taxosort-v3.vercel.app) | Learning-content classification, human-in-the-loop review and structured data exports. |
+| **[EcoScope](https://github.com/rafiasimran/ecoscope-zeiss-case-study)** · [Live demo](https://ecoscope-five.vercel.app/) | Industrial energy optimization through explainable analysis and AI-assisted recommendations. **First prize — ZEISS Energy Smart AI Challenge.** |
+| **[ML Data QA](https://github.com/rafiasimran/ml-data-qa)** | Dataset validation gates, leakage detection and reproducible evaluation on synthetic data. |
+| **[Automation Pipeline](https://github.com/rafiasimran/blog-automation-pipeline-showcase)** | Scheduled LLM workflows, structured outputs, quality gates and editorial approval. |
 
-English: B2–C1 · German: A2 certified, studying B1.
+## Engineering experiments
 
-[Email](mailto:imranrafia25789@gmail.com)
+| Project | Domain |
+| :--- | :--- |
+| [Industrial Energy ETL](https://github.com/rafiasimran/industrial-energy-etl) | AWS, Terraform, data transformation and quality reporting |
+| [RoboTriage](https://github.com/rafiasimran/robotriage) | Industrial fault analysis and downtime prioritization using simulated logs |
+| [Munich Air Quality Monitor](https://github.com/rafiasimran/munich-air-quality-monitor) | Environmental data pipelines and measurement validation |
+| [Q-Volution](https://q-volution-hackathon.vercel.app/dashboard) | Quantum-classical energy optimization · Rigetti Challenge, top five |
+
+## How I approach a build
+
+```text
+Problem discovery → Prototype → Validate → Iterate
+      ↑                                     │
+      └───────────── Learn ─────────────────┘
+```
+
+I value clear interfaces, measurable outcomes, explainable decisions and maintainable implementations. A prototype is a way to test a hypothesis, not a substitute for a reliable system.
+
+**Toolkit:** Python · TypeScript / JavaScript · SQL · React · Git · Playwright · MATLAB · Simulink
+
+## Research & writing
+
+I read scientific literature and write about applied AI, software quality and engineering on [DEV](https://dev.to/rafiacloud).
+
+---
+
+<div align="center">
+
+**Munich, Germany** · Open to project collaborations and 2027 work opportunities
+
+[rafiaimran.de@gmail.com](mailto:rafiaimran.de@gmail.com)
+
+</div>
