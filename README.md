@@ -1,6 +1,6 @@
 <div align="center">
 
-# Rafia Imran
+# Rafia 
 
 **Software · Applied AI · Product Engineering**
 
