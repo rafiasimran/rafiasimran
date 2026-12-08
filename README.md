@@ -1,6 +1,6 @@
 # Rafia Imran
 
-Engineering Physics & Data Science undergraduate at Munich University of Applied Sciences. I work on applied AI, software quality, automation and engineering data projects. My background includes a software QA internship and volunteer network support at a student residence in Munich.
+Engineering Physics & Data Science student at Munich University of Applied Sciences. I work on applied AI, software quality, automation and engineering data projects. My background includes a software QA internship and volunteer network support at a student residence in Munich.
 
 ## Selected projects
 
