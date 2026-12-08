@@ -1,8 +1,8 @@
 <div align="center">
 
-# Rafia 
+<img src="assets/engineering-banner.svg" alt="Rafia Imran — Software, Applied AI and Product Engineering" width="100%" />
 
-**Software · Applied AI · Product Engineering**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-087ea4?style=flat-square&logo=react&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-475569?style=flat-square&logo=postgresql&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-9a6700?style=flat-square&logo=amazonwebservices&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-6945a0?style=flat-square&logo=terraform&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-287c48?style=flat-square&logo=playwright&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2866a8?style=flat-square&logo=githubactions&logoColor=white)
 
 Building tools that turn complex workflows into usable, reliable systems.
 
@@ -29,6 +29,12 @@ I work at the intersection of software, engineering and product discovery. I am 
 | **[EcoScope](https://github.com/rafiasimran/ecoscope-zeiss-case-study)** · [Live demo](https://ecoscope-five.vercel.app/) | Industrial energy optimization through explainable analysis and AI-assisted recommendations. **First prize — ZEISS Energy Smart AI Challenge.** |
 | **[ML Data QA](https://github.com/rafiasimran/ml-data-qa)** | Dataset validation gates, leakage detection and reproducible evaluation on synthetic data. |
 | **[Automation Pipeline](https://github.com/rafiasimran/blog-automation-pipeline-showcase)** | Scheduled LLM workflows, structured outputs, quality gates and editorial approval. |
+
+## Engineering evidence
+
+Live workflow status (reported by GitHub Actions, not a static pass claim):
+
+[![ML Data QA tests](https://github.com/rafiasimran/ml-data-qa/actions/workflows/tests.yml/badge.svg)](https://github.com/rafiasimran/ml-data-qa/actions/workflows/tests.yml) [![RoboTriage tests](https://github.com/rafiasimran/robotriage/actions/workflows/tests.yml/badge.svg)](https://github.com/rafiasimran/robotriage/actions/workflows/tests.yml) [![Industrial ETL CI](https://github.com/rafiasimran/industrial-energy-etl/actions/workflows/ci.yml/badge.svg)](https://github.com/rafiasimran/industrial-energy-etl/actions/workflows/ci.yml)
 
 ## Engineering experiments
 
